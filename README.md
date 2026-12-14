@@ -1,8 +1,8 @@
-# u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd
+[![Minimum Vertex Cover: Fast Exact Graph Kernel](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![Rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/khaliefk/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/leaderboard)
+[![Reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/khaliefk/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
 
-![repo](https://img.shields.io/badge/repo-u--bryanphan--minimum--vertex--cover--fast--exact--graph--b785c0fd-blue)
-![python](https://img.shields.io/badge/python-3.13-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+# u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd
 
 Exact minimum vertex cover for batches of up to 64 undirected graphs with
 up to 40 vertices each. Least CPU time wins, so `main.py` is built around
@@ -74,3 +74,13 @@ python3 -P -s main.py
 ```
 
 Python 3 standard library only, no network.
+
+## Bounty
+
+Entry for [Minimum Vertex Cover: Fast Exact Graph Kernel](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+on make.fun. Exact answers only; among entries that pass every hidden
+test, the least CPU time wins.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
